@@ -1,4 +1,2 @@
-zabbix/zabbix-server-mysql:8.0-ubuntu
-zabbix/zabbix-server-mysql:8.0-centos
-zabbix/zabbix-web-nginx-mysql:8.0-ubuntu
-zabbix/zabbix-web-nginx-mysql:8.0-centos
+zabbix/zabbix-web-nginx-mysql:ubuntu-8.0.0
+zabbix/zabbix-web-nginx-mysql:centos-8.0.0
